@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Praveen | My Profile</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101018;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.profile {
+    width: 100%;
+    max-width: 400px;
+    background: #1c1c2b;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #383850;
+    box-shadow: 0 10px 35px #0008;
+}
+
+h1 {
+    color: #b58aff;
+    margin-bottom: 12px;
+}
+
+h2 {
+    margin: 15px 0;
+}
+
+p {
+    color: #c5c5d2;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #814bff, #00c8ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.skills {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.skills li {
+    background: #292941;
+    margin: 9px 0;
+    padding: 11px;
+    border-radius: 8px;
+}
+
+button, .portfolio-btn {
+    display: inline-block;
+    background: #914bff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 8px;
+}
+
+.portfolio-btn {
+    background: #087fce;
+}
+
+button:hover, .portfolio-btn:hover {
+    opacity: 0.8;
+}
+
+#message {
+    margin-top: 20px;
+    color: #62e6c2;
+    min-height: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="profile">
+
+    <div class="avatar">
+    <img src="images/profile1.jpg" alt="Praveen">
+    </div>
+
+    <h1>My Profile</h1>
+
+    <h2>Praveen Kumar</h2>
+
+    <p>
+        Hello! I am a Computer Science and
+        Business Systems student interested
+        in technology and web development.
+    </p>
+
+    <h2>My Skills</h2>
+
+    <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>C / C++</li>
+    </ul>
+
+    <button onclick="showMessage()">
+        Click Me
+    </button>
+
+    <br>
+
+    <a class="portfolio-btn"
+       href="https://praveen27-04.github.io/Praveen_Portfolio/"
+       target="_blank"
+       rel="noopener noreferrer">
+       View My Portfolio ↗
+    </a>
+
+    <p id="message"></p>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").innerText =
+    "Hello Praveen! Welcome to my profile page!";
+}
+</script>
+
+</body>
+</html>
